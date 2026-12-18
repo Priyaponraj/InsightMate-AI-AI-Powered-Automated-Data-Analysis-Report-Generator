@@ -5,7 +5,7 @@ openpyxl
 plotly
 google-genai
 python-dotenv
-
+reportlab
 
 # python -m streamlit run app.py
 
