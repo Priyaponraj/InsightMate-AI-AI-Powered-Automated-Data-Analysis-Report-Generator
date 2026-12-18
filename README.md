@@ -4,6 +4,13 @@
 
 The application allows users to upload datasets, automatically clean data, generate meaningful insights, explore visualizations, and interact with an AI-powered chatbot to understand their data more effectively.
 
+## 🌐 Live Application
+
+🔗 **Live Demo:** [InsightMate AI – Launch Application](https://insightmate-ai-ai-powered-automated-data-analysis-report-gener.streamlit.app/)
+
+Try the live application to explore automated data analysis, data cleaning, KPI generation, interactive visualizations, Gemini AI-powered insights, and PDF report generation.
+
+
 ## 🚀 Project Overview
 
 Analyzing large datasets manually can be time-consuming and requires technical knowledge.
