@@ -6,6 +6,7 @@ plotly
 google-genai
 python-dotenv
 reportlab
+matplotlib
 
 # python -m streamlit run app.py
 
